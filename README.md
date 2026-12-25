@@ -7,6 +7,6 @@
 - How to use AI safely
 - How to use prompts correctly to use AI as a tool, not a shortcut
 ## Tools I have used
-- Zotero: saved and cited sourcess
+- Zotero: saved and cited sources
 - ChatGPT, Gemini, Claude, etc.: Help by hinting with difficult things but never to help directly
-- Canva AI: To create visual art, AI-assisted image
+- Canva AI: To create visual art, AI-assisted image, 
